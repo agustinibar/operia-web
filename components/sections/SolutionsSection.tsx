@@ -36,12 +36,21 @@ export function SolutionsSection() {
               className={index === 0 ? "lg:col-span-2" : ""}
             >
               <SolutionCard
-                icon={solution.icon}
-                name={solution.name}
-                segment={solution.segment}
-                description={solution.description}
-                idealFor={solution.idealFor}
-                whatsappMessage={solution.whatsappMessage}
+              icon={solution.icon}
+              name={solution.name}
+              slug={solution.slug}
+              segment={solution.segment}
+              badge={solution.badge}
+              headline={solution.headline}
+              description={solution.description}
+              problem={solution.problem}
+              promise={solution.promise}
+              idealFor={solution.idealFor}
+              modules={solution.modules}
+              screens={solution.screens}
+              metrics={solution.metrics}
+              cta={solution.cta}
+              whatsappMessage={solution.whatsappMessage}
               />
             </div>
           ))}

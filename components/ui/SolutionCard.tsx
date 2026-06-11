@@ -2,21 +2,44 @@ import { ArrowRight, CheckCircle2, LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { getWhatsappLink } from "@/lib/whatsapp";
 
+type SolutionMetric = {
+  label: string;
+  value: string;
+};
+
 type SolutionCardProps = {
   icon: LucideIcon;
   name: string;
+  slug: string;
   segment: string;
+  badge: string;
+  headline: string;
   description: string;
+  problem: string;
+  promise: string;
   idealFor: string[];
+  modules: string[];
+  screens: string[];
+  metrics: SolutionMetric[];
+  cta: string;
   whatsappMessage: string;
 };
 
 export function SolutionCard({
   icon: Icon,
   name,
+  slug,
   segment,
+  badge,
+  headline,
   description,
+  problem,
+  promise,
   idealFor,
+  modules,
+  screens,
+  metrics,
+  cta,
   whatsappMessage,
 }: SolutionCardProps) {
   return (
@@ -82,7 +105,11 @@ export function SolutionCard({
           <ArrowRight className="ml-2 h-4 w-4" />
         </Button>
 
-        <Button href="#contacto" variant="secondary" className="w-full sm:w-auto">
+        <Button
+          href={`/solutions/${slug}`}
+          variant="secondary"
+          className="w-full sm:w-auto"
+        >
           Ver solución
         </Button>
       </div>
